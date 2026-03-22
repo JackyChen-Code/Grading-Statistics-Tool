@@ -1,0 +1,23 @@
+# 成绩与统分结果（不上传任何 Excel）
+*.xlsx
+~$*.xlsx
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.venv/
+venv/
+env/
+
+# PyInstaller 构建产物
+build/
+dist/
+
+# 编辑器 / 系统
+.idea/
+.vscode/
+*.swp
+Thumbs.db
+Desktop.ini
